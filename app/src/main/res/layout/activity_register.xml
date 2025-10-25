@@ -25,6 +25,7 @@
         android:text="Username"></TextView>
 
     <EditText
+        android:id="@+id/et_username_register"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="Masukkan Username"/>
@@ -35,13 +36,53 @@
         android:text="Password"></TextView>
 
     <EditText
+        android:id="@+id/et_password_register"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="Masukkan Password"
         android:inputType="textPassword"/>
+    
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Jenis Kelamin"></TextView>
 
-    <Button
+<RadioGroup
+    android:id="@+id/rg_gender"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+      <RadioButton
+          android:id="@+id/rb_pria"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:text="Pria"
+          ></RadioButton>
+    <RadioButton
+        android:id="@+id/rb_wanita"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Wanita"></RadioButton>
+</RadioGroup>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Domisili"></TextView>
+    <Spinner
+        android:id="@+id/spinner_domisili"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Daftar"/>
+        android:entries="@array/daftar_kota"></Spinner>
+    <CheckBox
+        android:id="@+id/cb_agree"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Saya setuju dengan Syarat dan Ketentuan"
+        android:layout_marginTop="10dp"></CheckBox>
+
+    <Button
+        android:id="@+id/btn_submit_register"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Daftar"
+        android:layout_marginTop="15dp"></Button>
 </LinearLayout>

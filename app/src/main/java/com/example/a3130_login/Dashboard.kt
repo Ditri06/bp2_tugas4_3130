@@ -12,9 +12,11 @@ class Dashboard : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_dashboard)
 
-        val tv_ucapan: TextView = findViewById(R.id.tv_ucapan)
-        val username = intent.getStringExtra("nama")
-        tv_ucapan.text = "Selamat Datang! $username"
+
+        val fragment = DashboardFragment()
+        supportFragmentManager.beginTransaction()
+            .replace(R.id.fragment_container, fragment)
+            .commit()
 
         val btn_web: Button = findViewById(R.id.btn_web)
         btn_web.setOnClickListener {
